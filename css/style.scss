@@ -18,21 +18,33 @@
         left: 5%;
         padding-inline: 8px;
 
-        @include m.small {
-            top: 60%;
+        @include m.xs {
+            top: 60%
         }
 
         &-text {
             font-size: 2rem;
             margin-bottom: 8px;
 
-            span {
-                color: #954751;
+            @include m.small {
+                font-size: 1.5rem;
+            }
+
+            @include m.xs {
+                font-size: 1.25rem;
             }
         }
 
+        span {
+            color: #954751;
+        }
+
         &-description {
-            margin-bottom: 16px;
+            margin-bottom: 10px;
+
+            @include m.xs {
+                font-size: 0.85rem;
+            }
         }
     }
 
@@ -45,17 +57,25 @@
         border-radius: 24px;
         transition: all 0.2s ease;
 
+        @include m.small {
+            font-size: 0.85rem;
+            padding: 8px 18px;
+        }
+
+        @include m.xs {
+            font-size: 0.75rem;
+            padding: 6px 16px;
+        }
+
+
+
         &:hover {
             transform: translateY(3px);
             box-shadow: 0 2px 0 #6F2935;
         }
-
-        @include m.small {
-            font-size: 0.85rem;
-            padding: 7px 10px;
-        }
     }
 }
+
 
 
 .feature {

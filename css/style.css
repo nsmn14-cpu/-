@@ -21,12 +21,14 @@ section {
 }
 @media (max-width: 850px) {
   section {
-    padding: 32px 16px;
+    padding: 100px 16px;
+    margin-top: -100px;
   }
 }
 @media (max-width: 500px) {
   section {
-    padding: 16px 16px;
+    padding: 70px 16px;
+    margin-top: -70px;
   }
 }
 
@@ -261,7 +263,7 @@ section {
   left: 5%;
   padding-inline: 8px;
 }
-@media (max-width: 767px) {
+@media (max-width: 500px) {
   .mainvisual-title {
     top: 60%;
   }
@@ -270,11 +272,26 @@ section {
   font-size: 2rem;
   margin-bottom: 8px;
 }
-.mainvisual-title-text span {
+@media (max-width: 767px) {
+  .mainvisual-title-text {
+    font-size: 1.5rem;
+  }
+}
+@media (max-width: 500px) {
+  .mainvisual-title-text {
+    font-size: 1.25rem;
+  }
+}
+.mainvisual-title span {
   color: #954751;
 }
 .mainvisual-title-description {
-  margin-bottom: 16px;
+  margin-bottom: 10px;
+}
+@media (max-width: 500px) {
+  .mainvisual-title-description {
+    font-size: 0.85rem;
+  }
 }
 .mainvisual-btn {
   background-color: #9A3F4D;
@@ -285,15 +302,21 @@ section {
   border-radius: 24px;
   transition: all 0.2s ease;
 }
-.mainvisual-btn:hover {
-  transform: translateY(3px);
-  box-shadow: 0 2px 0 #6F2935;
-}
 @media (max-width: 767px) {
   .mainvisual-btn {
     font-size: 0.85rem;
-    padding: 7px 10px;
+    padding: 8px 18px;
   }
+}
+@media (max-width: 500px) {
+  .mainvisual-btn {
+    font-size: 0.75rem;
+    padding: 6px 16px;
+  }
+}
+.mainvisual-btn:hover {
+  transform: translateY(3px);
+  box-shadow: 0 2px 0 #6F2935;
 }
 
 .feature-list {
