@@ -1,0 +1,74 @@
+@use 'mixin' as m;
+
+html {
+    font-size: 100%;
+}
+
+img {
+    max-width: 100%;
+}
+
+a {
+    display: inline-block;
+    text-decoration: none;
+    color: #000;
+}
+
+ul {
+    list-style: none;
+}
+
+section {
+    padding: 80px 16px;
+
+    @include m.medium {
+        padding: 32px 16px;
+    }
+
+    @include m.xs {
+        padding: 16px 16px;
+    }
+}
+
+.container {
+    max-width: 1200px;
+    margin-inline: auto;
+    padding-inline: 16px;
+}
+
+.wrapper {
+    max-width: 1000px;
+    margin-inline: auto;
+    padding-inline: 16px;
+}
+
+.sec-bg {
+    background-color: #fff8f6;
+}
+
+.sec-sub-bg {
+    background-color: #FFF1EC;
+}
+
+.sec-title-center {
+    text-align: center;
+    display: block;
+    margin-bottom: 32px;
+    margin-top: 24px;
+    font-size: 24px;
+    font-weight: bold;
+
+    &::after {
+        content: "";
+        display: block;
+        width: 10%;
+        height: 4px;
+        margin: 12px auto 0;
+        background-color: #954741;
+    }
+}
+
+.section-description {
+    text-align: center;
+    margin-bottom: 20px;
+}

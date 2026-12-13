@@ -1,0 +1,50 @@
+@use 'mixin' as m;
+
+.footer {
+    padding: 30px 0;
+    font-size: 0.8rem;
+    color: #FFF;
+    background-color: #4a3731;
+
+    &-content {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 24px;
+
+        @include m.medium {
+            flex-direction: column;
+            gap: 24px;
+            text-align: center;
+        }
+    }
+
+    ul {
+        display: flex;
+
+        @include m.medium {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px 20px;
+        }
+
+        li {
+            margin-left: 16px;
+
+            @include m.medium {
+                &:last-child {
+                    grid-column: 1 / -1;
+                }
+            }
+
+            a {
+                color: #FFF;
+            }
+        }
+    }
+
+    p {
+        text-align: center;
+        font-size: 0.8rem;
+    }
+}

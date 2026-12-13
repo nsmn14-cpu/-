@@ -1,0 +1,28 @@
+$large: 1150px;
+$medium: 850px;
+$small: 767px;
+$xs: 500px;
+
+@mixin large {
+    @media (max-width: ($large)) {
+        @content;
+    }
+}
+
+@mixin medium {
+    @media (max-width: ($medium)) {
+        @content;
+    }
+}
+
+@mixin small {
+    @media (max-width: ($small)) {
+        @content;
+    }
+}
+
+@mixin xs {
+    @media (max-width: ($xs)) {
+        @content;
+    }
+}
